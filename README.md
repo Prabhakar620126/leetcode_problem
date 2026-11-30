@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0242-valid-anagram) |
 ## Stack
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0022-generate-parentheses) |
 ## Trie
 |  |
 | ------- |
@@ -125,4 +128,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Prabhakar620126/leetcode_problem/tree/master/2220-minimum-bit-flips-to-convert-number) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
