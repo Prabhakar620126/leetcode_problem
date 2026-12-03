@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0238-product-of-array-except-self) |
 | [0503-next-greater-element-ii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0735-asteroid-collision) |
 | [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0152-maximum-product-subarray) |
+| [0542-01-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0542-01-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -183,11 +185,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
+| [0542-01-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
 ## Matrix
 |  |
 | ------- |
+| [0542-01-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
