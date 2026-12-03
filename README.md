@@ -170,12 +170,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0098-validate-binary-search-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
 | [0450-delete-node-in-a-bst](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0450-delete-node-in-a-bst) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0098-validate-binary-search-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
 | [0733-flood-fill](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0733-flood-fill) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0098-validate-binary-search-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
 | [0450-delete-node-in-a-bst](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0450-delete-node-in-a-bst) |
@@ -219,5 +222,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0098-validate-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0450-delete-node-in-a-bst) |
 <!---LeetCode Topics End-->
