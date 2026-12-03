@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0735-asteroid-collision) |
 | [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1020-number-of-enclaves) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
 | [0733-flood-fill](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -188,10 +190,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1020-number-of-enclaves) |
 ## Matrix
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1020-number-of-enclaves) |
+## Union-Find
+|  |
+| ------- |
+| [1020-number-of-enclaves](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1020-number-of-enclaves) |
 <!---LeetCode Topics End-->
