@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0238-product-of-array-except-self) |
 | [0503-next-greater-element-ii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0735-asteroid-collision) |
+| [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -180,4 +181,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
+| [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
