@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0126-word-ladder-ii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0127-word-ladder) |
 | [0217-contains-duplicate](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0242-valid-anagram) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0125-valid-palindrome) |
+| [0126-word-ladder-ii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0242-valid-anagram) |
 ## Stack
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0051-n-queens) |
+| [0126-word-ladder-ii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0126-word-ladder-ii) |
 | [0216-combination-sum-iii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0216-combination-sum-iii) |
 ## Algorithm X
 |  |
@@ -188,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0127-word-ladder) |
 | [0199-binary-tree-right-side-view](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
 | [0542-01-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0542-01-matrix) |
@@ -208,5 +212,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
