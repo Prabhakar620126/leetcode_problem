@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0152-maximum-product-subarray) |
@@ -248,4 +249,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0703-kth-largest-element-in-a-stream) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
