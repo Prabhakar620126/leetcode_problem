@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0064-minimum-path-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0064-minimum-path-sum) |
 | [0542-01-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
