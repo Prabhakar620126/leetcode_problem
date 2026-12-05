@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1631-path-with-minimum-effort) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [1631-path-with-minimum-effort](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1631-path-with-minimum-effort) |
 ## Two Pointers
 |  |
 | ------- |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0215-kth-largest-element-in-an-array) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1631-path-with-minimum-effort](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1631-path-with-minimum-effort) |
 ## Quickselect
 |  |
 | ------- |
@@ -192,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0733-flood-fill](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1631-path-with-minimum-effort) |
 ## Binary Tree
 |  |
 | ------- |
@@ -216,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1631-path-with-minimum-effort) |
 ## Matrix
 |  |
 | ------- |
@@ -224,10 +229,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1631-path-with-minimum-effort) |
 ## Union-Find
 |  |
 | ------- |
 | [1020-number-of-enclaves](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1631-path-with-minimum-effort) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -264,4 +271,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0070-climbing-stairs) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
