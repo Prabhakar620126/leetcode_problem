@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0213-house-robber-ii) |
 | [0542-01-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0542-01-matrix) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Hash Table
 |  |
 | ------- |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0215-kth-largest-element-in-an-array) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1631-path-with-minimum-effort) |
 ## Quickselect
 |  |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0733-flood-fill](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1020-number-of-enclaves](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1631-path-with-minimum-effort) |
 ## Binary Tree
@@ -217,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
 | [0542-01-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -275,4 +279,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/Prabhakar620126/leetcode_problem/tree/master/1631-path-with-minimum-effort) |
+## Graph Theory
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0787-cheapest-flights-within-k-stops) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Prabhakar620126/leetcode_problem/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
